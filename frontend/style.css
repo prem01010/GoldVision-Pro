@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    background: #0c0f14;
+    color: #f1c40f;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.app {
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: red;
+}
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.bottom {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background: #131722;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #1f2633;
+}
+
+.card.big {
+    font-size: 24px;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+button {
+    background: #1f2633;
+    border: 1px solid #f1c40f;
+    color: #f1c40f;
+    padding: 10px 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #f1c40f;
+    color: black;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 8px;
+    border-bottom: 1px solid #1f2633;
+    text-align: center;
+}
+
+th {
+    background: #1a1f2a;
+}

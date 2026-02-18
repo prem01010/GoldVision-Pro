@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>GoldVision Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header>
+        <h1>GoldVision Pro</h1>
+        <div class="status-dot" id="connectionDot"></div>
+    </header>
+
+    <div class="main-grid">
+
+        <!-- LEFT PANEL -->
+        <div class="panel">
+
+            <div class="card big">
+                <h2>Market Price</h2>
+                <div id="price" class="price">Loading...</div>
+            </div>
+
+            <div class="card">
+                <h2>Prediction</h2>
+                <div id="prediction"></div>
+            </div>
+
+            <!-- ✅ LIVE PNL -->
+            <div class="card">
+                <h2>Live PnL</h2>
+                <div id="livePnl">Loading...</div>
+            </div>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="panel">
+
+            <div class="card">
+                <h2>Latest News</h2>
+                <div id="news"></div>
+            </div>
+
+            <!-- ✅ CLOSED PNL HISTORY -->
+            <div class="card">
+                <h2>Closed PnL History</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ticket</th>
+                            <th>Type</th>
+                            <th>Profit</th>
+                            <th>Time</th>
+                        </tr>
+                    </thead>
+                    <tbody id="pnlHistory"></tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="bottom">
+
+        <div class="card controls">
+            <button id="tradeBtn">Execute Trade</button>
+            <button id="trailBtn">Update Trailing SL</button>
+        </div>
+
+        <div class="card history">
+            <h2>Trade History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ticket</th>
+                        <th>Entry</th>
+                        <th>SL</th>
+                        <th>TP</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody id="journal"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
